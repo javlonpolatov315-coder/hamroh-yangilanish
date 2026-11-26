@@ -1,15 +1,15 @@
 {
-    "versiya":  "2026.11.26.1227",
+    "versiya":  "2026.11.26.1659",
     "izoh":  "",
-    "sana":  "2026-11-26 12:27",
+    "sana":  "2026-11-26 16:59",
     "fayllar":  [
                     {
                         "yol":  "Hamroh.exe",
-                        "sha256":  "71e0611291651d1d0b3f1b2b380fb1dbfaddcacb391e7116f4920ab8f5530bff"
+                        "sha256":  "21c9035f4c6f1e057ad1fcbc6f60de8cfeb5d4f5b5cf9c49eeee8cad63b6a45b"
                     },
                     {
                         "yol":  "app/hamroh.html",
-                        "sha256":  "b76794e1f2a619bc19d7fc2e77311e98b92f6edba1fc1eb779270ae264f8f46f"
+                        "sha256":  "049663cf681196778ef0db976108d56bd868941f1f01b280efb02cc278dcfc7b"
                     },
                     {
                         "yol":  "app/manifest.json",
@@ -36,5 +36,5 @@
                         "sha256":  "4c2d5b6e9433860eead48c01da89ec6ffa4a1ac33d3def1dc4ca0d7d1bf9bcf0"
                     }
                 ],
-    "imzo":  "LrScQoA9XHATEptbMZuOYWs02dKRIoaDS1ZC7O5-B3VzRS1dyqMQOE_o3g-jd1xCNpIPiiRQ4NGo_TR_frRfOou50tAWtvFqxjQvI3jWB4_sPXbI-nI99JcsDBm8KMwNOf_l0gj1Pkz8MfgMEkQxhXqCtyXZ9LXnP0O7QOipx5I"
+    "imzo":  "CP5mNmDFLhXO5om3zjHinB52qDwu9rSdwQlyDPPP5mOP8HL8lGUy6qeSUH7JaCUb8EOQ89khHFRSszosP9ghOPzzIcPyAoCM3TVgbBosXX6wfhXChBQK7yiH61cshRNxdXLu1512c0dAkNQYZSs8vsqqHx1PdenEZioV1yzL0CI"
 }
