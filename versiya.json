@@ -1,7 +1,7 @@
 {
-    "versiya":  "2026.12.03.1326",
+    "versiya":  "2026.12.09.1137",
     "izoh":  "",
-    "sana":  "2026-12-03 13:26",
+    "sana":  "2026-12-09 11:37",
     "fayllar":  [
                     {
                         "yol":  "Hamroh.exe",
@@ -9,7 +9,7 @@
                     },
                     {
                         "yol":  "app/hamroh.html",
-                        "sha256":  "e44430cd5dd53f5465c52fb1cc1b91bebada4b6f94c709badd6772ad1048334a"
+                        "sha256":  "9bf68d41aa4d297cbf0377c1a539a709033087880331a3c04e5a1d29dc6303f3"
                     },
                     {
                         "yol":  "app/manifest.json",
@@ -36,5 +36,5 @@
                         "sha256":  "4c2d5b6e9433860eead48c01da89ec6ffa4a1ac33d3def1dc4ca0d7d1bf9bcf0"
                     }
                 ],
-    "imzo":  "FWYMSgjiS-Cp7V5bjbJtP2CqCksDDq2rerHXK3h8zq29mgprmBggYZdgwTwNSHmw3Vy7pWalFxF2mKUDuIC7nfHWPdWBPKVAFBVmAL8pV4RGDDboSRE2CSlqhCW8t1fge6daK1sVK-Bq72pjloBgGeKmuJLfpgTFDdC6ouneF-E"
+    "imzo":  "c8AfyhKm0GyruEjXvAMHT78DnySG06nY77CiQIwi7FO8wOTQEImupdgmhsVIhvyOqhlbQYWI0tjEXfser7h1AVOv2kYi3v73fDJhqIgYjXj1iw8UlQzOuSoxQr491H2NmDOL5QsCNBHuUbhrNgtCn3S1MTacHLZlWzL9H5M4epI"
 }
