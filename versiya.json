@@ -1,7 +1,7 @@
 {
-    "versiya":  "2026.12.11.1533",
-    "izoh":  "MHMS\u0027ga tayyorgarlik: firma kartasida Hisob siyosati bo\u0027limi va buyruq loyihasini chop etish; hisob rejasi jadvalga o\u0027tkazildi",
-    "sana":  "2026-12-11 15:34",
+    "versiya":  "2026.12.11.1758",
+    "izoh":  "firma ochilganda va almashtirilganda noto\u0027g\u0027ri raqam ko\u0027rinmaydi; ustav fondi ogohlantirishi; xaridor imzolamagan fakturalar; balansda QQS ortiqchasi to\u0027g\u0027ri satrda",
+    "sana":  "2026-12-11 17:58",
     "fayllar":  [
                     {
                         "yol":  "Hamroh.exe",
@@ -9,7 +9,7 @@
                     },
                     {
                         "yol":  "app/hamroh.html",
-                        "sha256":  "a57a3d72cf11cf37cf2c71ad8c4c6dd1a70873c9f3d0fb721d46121492f4d306"
+                        "sha256":  "2e5c966aca3fc2b6548be0e97c15f1f47d572fa5407a04d5a55f8de136f7336d"
                     },
                     {
                         "yol":  "app/manifest.json",
@@ -36,5 +36,5 @@
                         "sha256":  "4c2d5b6e9433860eead48c01da89ec6ffa4a1ac33d3def1dc4ca0d7d1bf9bcf0"
                     }
                 ],
-    "imzo":  "Rp-SuVXHFqfXveglAyGwpUkXRr0qjQnYOoiGSLaC0PCd1h7WqQAEIDI3lH55kE9BWeQ5esUV29lIny_MfWEzJIfmzi2wP0Dd85pOAgk_8KIwf1Q8suzWeKCAqSpTikulUrF6qc3SRbsBjplVyF0B95FC3lFxG_GzZaqeFvKWCyY"
+    "imzo":  "ETJJ3RTHB0rcDrvVnujrKVmAZY_0awcf4HTJjjXk_t4I87leT4uzABjarvXa2VAnXSttV3gVR03-1KCCp6x6r4_-ytwcnV9-3Uh-0pJAtUAU9MNO0nlLc3mjIqXIv2pSh6Cmd2uHpqM-HfhhOhetWLviP1AGNjmMc9s5DeCyOvc"
 }
