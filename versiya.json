@@ -1,7 +1,7 @@
 {
-    "versiya":  "2026.12.09.1137",
-    "izoh":  "",
-    "sana":  "2026-12-09 11:37",
+    "versiya":  "2026.12.11.1533",
+    "izoh":  "MHMS\u0027ga tayyorgarlik: firma kartasida Hisob siyosati bo\u0027limi va buyruq loyihasini chop etish; hisob rejasi jadvalga o\u0027tkazildi",
+    "sana":  "2026-12-11 15:34",
     "fayllar":  [
                     {
                         "yol":  "Hamroh.exe",
@@ -9,7 +9,7 @@
                     },
                     {
                         "yol":  "app/hamroh.html",
-                        "sha256":  "9bf68d41aa4d297cbf0377c1a539a709033087880331a3c04e5a1d29dc6303f3"
+                        "sha256":  "a57a3d72cf11cf37cf2c71ad8c4c6dd1a70873c9f3d0fb721d46121492f4d306"
                     },
                     {
                         "yol":  "app/manifest.json",
@@ -36,5 +36,5 @@
                         "sha256":  "4c2d5b6e9433860eead48c01da89ec6ffa4a1ac33d3def1dc4ca0d7d1bf9bcf0"
                     }
                 ],
-    "imzo":  "c8AfyhKm0GyruEjXvAMHT78DnySG06nY77CiQIwi7FO8wOTQEImupdgmhsVIhvyOqhlbQYWI0tjEXfser7h1AVOv2kYi3v73fDJhqIgYjXj1iw8UlQzOuSoxQr491H2NmDOL5QsCNBHuUbhrNgtCn3S1MTacHLZlWzL9H5M4epI"
+    "imzo":  "Rp-SuVXHFqfXveglAyGwpUkXRr0qjQnYOoiGSLaC0PCd1h7WqQAEIDI3lH55kE9BWeQ5esUV29lIny_MfWEzJIfmzi2wP0Dd85pOAgk_8KIwf1Q8suzWeKCAqSpTikulUrF6qc3SRbsBjplVyF0B95FC3lFxG_GzZaqeFvKWCyY"
 }
