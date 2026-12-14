@@ -1,7 +1,7 @@
 {
-    "versiya":  "2026.12.11.1758",
-    "izoh":  "firma ochilganda va almashtirilganda noto\u0027g\u0027ri raqam ko\u0027rinmaydi; ustav fondi ogohlantirishi; xaridor imzolamagan fakturalar; balansda QQS ortiqchasi to\u0027g\u0027ri satrda",
-    "sana":  "2026-12-11 17:58",
+    "versiya":  "2026.12.14.1403",
+    "izoh":  "Savdo sinovi tuzatishlari: asosiy vositalar 21-son BHMS bo\u0027yicha, Didox orqali kelgan asosiy vosita ikki marta hisoblanmaydi, xaridor qaytarishi va pulni qaytarish, kassaga naqd olish, inventarizatsiya, forma to\u0027ldirilayotganda ma\u0027lumot o\u0027chmaydi, Yuklanmalar papkasiga avtomatik zaxira tushmaydi",
+    "sana":  "2026-12-14 14:03",
     "fayllar":  [
                     {
                         "yol":  "Hamroh.exe",
@@ -9,7 +9,7 @@
                     },
                     {
                         "yol":  "app/hamroh.html",
-                        "sha256":  "2e5c966aca3fc2b6548be0e97c15f1f47d572fa5407a04d5a55f8de136f7336d"
+                        "sha256":  "da1c351295b83ce7ac12ffc92284bb145b0f2c1465f395d57db4d8a3c35b47ea"
                     },
                     {
                         "yol":  "app/manifest.json",
@@ -36,5 +36,5 @@
                         "sha256":  "4c2d5b6e9433860eead48c01da89ec6ffa4a1ac33d3def1dc4ca0d7d1bf9bcf0"
                     }
                 ],
-    "imzo":  "ETJJ3RTHB0rcDrvVnujrKVmAZY_0awcf4HTJjjXk_t4I87leT4uzABjarvXa2VAnXSttV3gVR03-1KCCp6x6r4_-ytwcnV9-3Uh-0pJAtUAU9MNO0nlLc3mjIqXIv2pSh6Cmd2uHpqM-HfhhOhetWLviP1AGNjmMc9s5DeCyOvc"
+    "imzo":  "D_2EbKR5WrM_UZg2db4IK-KOg1U24EssvwJ3n8TxtyBXpixVk3t157QVL1Yt21yTCKTPvSgRFmNjzZ-j2Zyo5v9_J-uqyL7AodkJ3vrAnbyEFKGL54eC1og_zh4k2YENDbRca6ZvDxKALQsu77YsQ6YRqVDrH04IEuPwctnScZU"
 }
