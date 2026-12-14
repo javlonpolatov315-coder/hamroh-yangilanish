@@ -1,7 +1,7 @@
 {
-    "versiya":  "2026.12.14.1403",
-    "izoh":  "Savdo sinovi tuzatishlari: asosiy vositalar 21-son BHMS bo\u0027yicha, Didox orqali kelgan asosiy vosita ikki marta hisoblanmaydi, xaridor qaytarishi va pulni qaytarish, kassaga naqd olish, inventarizatsiya, forma to\u0027ldirilayotganda ma\u0027lumot o\u0027chmaydi, Yuklanmalar papkasiga avtomatik zaxira tushmaydi",
-    "sana":  "2026-12-14 14:03",
+    "versiya":  "2026.12.14.1525",
+    "izoh":  "Ishlab chiqarish tuzatishlari: oy yopilgandan keyin xomashyo sarfi yo\u0027qolmaydi, ma\u0027muriy xizmatlar tannarxga kirmaydi, elektr va kommunal xizmatlar umumishlab xarajatiga, ish haqi xabari to\u0027g\u0027rilandi",
+    "sana":  "2026-12-14 15:25",
     "fayllar":  [
                     {
                         "yol":  "Hamroh.exe",
@@ -9,7 +9,7 @@
                     },
                     {
                         "yol":  "app/hamroh.html",
-                        "sha256":  "da1c351295b83ce7ac12ffc92284bb145b0f2c1465f395d57db4d8a3c35b47ea"
+                        "sha256":  "84978c5a0a59dc55e9d2da0f090046e0692fb166628628ba17bb5439f55945fd"
                     },
                     {
                         "yol":  "app/manifest.json",
@@ -36,5 +36,5 @@
                         "sha256":  "4c2d5b6e9433860eead48c01da89ec6ffa4a1ac33d3def1dc4ca0d7d1bf9bcf0"
                     }
                 ],
-    "imzo":  "D_2EbKR5WrM_UZg2db4IK-KOg1U24EssvwJ3n8TxtyBXpixVk3t157QVL1Yt21yTCKTPvSgRFmNjzZ-j2Zyo5v9_J-uqyL7AodkJ3vrAnbyEFKGL54eC1og_zh4k2YENDbRca6ZvDxKALQsu77YsQ6YRqVDrH04IEuPwctnScZU"
+    "imzo":  "FXS4wt_tyK7mUM8svwwr7zjbTWUSHCCgdtHGXNW-_Z36TrAhpu3qRkTNU87lCR9IZPVPJmFtNab_mhtDSL5laB7nIAAyq35McdKyQqc0v_-Xpt8ua-W1KRs7QcU2BFPpUJpGtiaDDU_SDiD9Bg6slQ6P0j49w3aEKLyI4FMk3LI"
 }
