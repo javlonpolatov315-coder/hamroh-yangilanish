@@ -1,7 +1,7 @@
 {
-    "versiya":  "2026.12.14.1525",
-    "izoh":  "Ishlab chiqarish tuzatishlari: oy yopilgandan keyin xomashyo sarfi yo\u0027qolmaydi, ma\u0027muriy xizmatlar tannarxga kirmaydi, elektr va kommunal xizmatlar umumishlab xarajatiga, ish haqi xabari to\u0027g\u0027rilandi",
-    "sana":  "2026-12-14 15:25",
+    "versiya":  "2026.12.14.1635",
+    "izoh":  "Yil yopish: yanvar-mart oylarida o\u0027tgan yil ko\u0027rsatiladi, yilni tanlash mumkin; inventarizatsiyani farqsiz o\u0027tkazilgan deb belgilash",
+    "sana":  "2026-12-14 16:35",
     "fayllar":  [
                     {
                         "yol":  "Hamroh.exe",
@@ -9,7 +9,7 @@
                     },
                     {
                         "yol":  "app/hamroh.html",
-                        "sha256":  "84978c5a0a59dc55e9d2da0f090046e0692fb166628628ba17bb5439f55945fd"
+                        "sha256":  "39f9a18bc59f3d782eed4a6dac2582fbfd3270672ab22eb5e266669b30e11656"
                     },
                     {
                         "yol":  "app/manifest.json",
@@ -36,5 +36,5 @@
                         "sha256":  "4c2d5b6e9433860eead48c01da89ec6ffa4a1ac33d3def1dc4ca0d7d1bf9bcf0"
                     }
                 ],
-    "imzo":  "FXS4wt_tyK7mUM8svwwr7zjbTWUSHCCgdtHGXNW-_Z36TrAhpu3qRkTNU87lCR9IZPVPJmFtNab_mhtDSL5laB7nIAAyq35McdKyQqc0v_-Xpt8ua-W1KRs7QcU2BFPpUJpGtiaDDU_SDiD9Bg6slQ6P0j49w3aEKLyI4FMk3LI"
+    "imzo":  "WRSEiNGbjvA6jBZBAj7FgSCEurnFZ7XT2UyaNtzv5kctyhpc4R-8ayBhqSC07Po3uDCQ0IkZWeVNLzOQdoHtD5R0nDfJCV9_R4uDuw-nBNtNKbX71-ToweDJL69OMUws3iQPgFWwZgmffU6FTt8q7FXwqb3D35tZptZQ_smMy90"
 }
