@@ -1,7 +1,7 @@
 {
-    "versiya":  "2026.12.14.1635",
-    "izoh":  "Yil yopish: yanvar-mart oylarida o\u0027tgan yil ko\u0027rsatiladi, yilni tanlash mumkin; inventarizatsiyani farqsiz o\u0027tkazilgan deb belgilash",
-    "sana":  "2026-12-14 16:35",
+    "versiya":  "2026.12.15.1324",
+    "izoh":  "Yil yopish: yanvar-mart oylarida yopilmagan oylar endi to\u0027g\u0027ri ko\u0027rsatiladi; budjet sverkasi yuklanmagani tayyor deb sanalmaydi; bo\u0027sh yil uchun foiz chiqmaydi",
+    "sana":  "2026-12-15 13:24",
     "fayllar":  [
                     {
                         "yol":  "Hamroh.exe",
@@ -9,7 +9,7 @@
                     },
                     {
                         "yol":  "app/hamroh.html",
-                        "sha256":  "39f9a18bc59f3d782eed4a6dac2582fbfd3270672ab22eb5e266669b30e11656"
+                        "sha256":  "3256287c9002b9fa323f8a3cb1f4e56b081c62b87ca1546077e295cff550ade6"
                     },
                     {
                         "yol":  "app/manifest.json",
@@ -36,5 +36,5 @@
                         "sha256":  "4c2d5b6e9433860eead48c01da89ec6ffa4a1ac33d3def1dc4ca0d7d1bf9bcf0"
                     }
                 ],
-    "imzo":  "WRSEiNGbjvA6jBZBAj7FgSCEurnFZ7XT2UyaNtzv5kctyhpc4R-8ayBhqSC07Po3uDCQ0IkZWeVNLzOQdoHtD5R0nDfJCV9_R4uDuw-nBNtNKbX71-ToweDJL69OMUws3iQPgFWwZgmffU6FTt8q7FXwqb3D35tZptZQ_smMy90"
+    "imzo":  "m8mowaTiKoUiloPppsrwLAMLatZ8HQ2mCCuwod-kati5YKGm8aNfdiHOsavXdGLQl0fv0JaevHETw7LfZ7AlCR9UEzsiv3S1CYau-k_MhusuN0V4TiHTlwS4upXxbFYS-zBvesHmIS05tZ6ulcLdt_ria2MhwEK3dgqXtJazj8c"
 }
